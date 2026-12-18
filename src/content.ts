@@ -8,6 +8,7 @@ export const person = {
   availability: "Open to remote and DFW roles",
   summary:
     "Software engineer with four years building React and TypeScript products on Python and .NET services, most recently on a high-traffic advertising platform serving enterprise clients. Seven years in technology roles overall, an M.S. in Computer Science, and a habit of taking features all the way through code review, QA and release.",
+  photo: { src: "headshot.webp", alt: "Samuel Wade" },
   links: {
     github: "https://github.com/swade-55",
     linkedin: "https://www.linkedin.com/in/samuel-wade-b45473a1/",
@@ -118,6 +119,12 @@ export const projects: Project[] = [
     ],
     tech: ["React Native", "TypeScript", "CodeMirror", "Maestro", "TestFlight", "GitHub Actions"],
     private: true,
+    images: [
+      { src: "projects/reactinterviewapp-home.webp", alt: "Home screen with today's practice, streak and time goal" },
+      { src: "projects/reactinterviewapp-blind75.webp", alt: "Blind 75 question list grouped by topic with solved markers" },
+      { src: "projects/reactinterviewapp-editor.webp", alt: "In-app code editor with a two-pointer solution" },
+      { src: "projects/reactinterviewapp-result.webp", alt: "Run result showing all four test cases accepted" },
+    ],
   },
   {
     name: "falsehats",
